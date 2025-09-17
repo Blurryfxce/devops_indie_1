@@ -3,7 +3,7 @@ def printer(string):
     return string
 
 
-def string_info(string):
+def stringInfo(string):
     _capsCount: int = 0
     _lowerCount: int = 0
 
@@ -20,4 +20,18 @@ def string_info(string):
 
 
 message = printer(input("Введіть стрінгу: "))
-string_info(message)
+stringInfo(message)
+
+
+def stringToCapsList(string: str) -> list:
+    caps_list = []
+    for c in string:
+        caps_list.append(c.capitalize())
+
+    return caps_list
+
+
+print(stringToCapsList('smogtether'))
+
+
+
