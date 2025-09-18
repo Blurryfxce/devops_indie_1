@@ -13,10 +13,14 @@ def stringInfo(string):
         else:
             _lowerCount += 1
 
-    if _capsCount > 0 and _lowerCount == 0: print("All caps")
-    elif _capsCount == 0 and _lowerCount > 0: print("All lower")
-    elif _capsCount > 0 and _lowerCount > 0: print("Mixed")
-    else: print("No letters")
+    if _capsCount > 0 and _lowerCount == 0:
+        print("All caps")
+    elif _capsCount == 0 and _lowerCount > 0:
+        print("All lower")
+    elif _capsCount > 0 and _lowerCount > 0:
+        print("Mixed")
+    else:
+        print("No letters")
 
 
 message = printer(input("Введіть стрінгу: "))
@@ -33,15 +37,17 @@ def stringToCapsList(string: str) -> list:
 
 print(stringToCapsList('smogtether'))
 
-
 parityCounter: int = 0
 
 
 def odd_even_queue():
     global parityCounter
-    if parityCounter == 0: return
-    if parityCounter % 2 == 0: print("Парне")
-    else: print("Непарне")
+    if parityCounter == 0:
+        return
+    if parityCounter % 2 == 0:
+        print("Парне")
+    else:
+        print("Непарне")
     parityCounter += 1
 
 
