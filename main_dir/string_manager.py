@@ -4,6 +4,11 @@ def printer(string):
 
 
 def stringInfo(string):
+
+    if isinstance(string, str):
+        print("Це не рядок!")
+        return
+
     _capsCount: int = 0
     _lowerCount: int = 0
 
@@ -19,7 +24,12 @@ def stringInfo(string):
     else: print("No letters")
 
 
-def stringToCapsList(string: str) -> list:
+def stringToCapsList(string) -> list:
+
+    if isinstance(string, str):
+        print("Це не рядок!")
+        return []
+
     caps_list = []
     for c in string:
         caps_list.append(c.capitalize())
